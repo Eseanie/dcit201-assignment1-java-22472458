@@ -1,4 +1,4 @@
-public class MomoWallet {
+public class MoMoWallet {
     //constant
 
     public static final double DAILY_LIMIT = 5000.0;
@@ -13,7 +13,7 @@ public class MomoWallet {
 
 
     // Constructor
-    public MomoWallet(String ownerName, String phoneNumber, String pin) {
+    public MoMoWallet(String ownerName, String phoneNumber, String pin) {
         if (phoneNumber == null || !phoneNumber.matches("0[0-9]{9}")) {
             throw new IllegalArgumentException(
                     "Invalid phone number. Phone number must start with '0' and must be 10 digits");
@@ -65,7 +65,7 @@ public class MomoWallet {
         return true;
     }
 
-    public boolean transfer(MomoWallet receipient, double amount, String pin) {
+    public boolean transfer(MoMoWallet receipient, double amount, String pin) {
         if (receipient == null) {
             return false;
         }
@@ -118,7 +118,7 @@ public class MomoWallet {
     }
 
     public static void main(String[] args) {
-        MomoWallet wallet = new MomoWallet("Stephanie Esinam", "0245679018", "2254");
+        MoMoWallet wallet = new MoMoWallet("Stephanie Esinam", "0245679018", "2254");
         System.out.println("Owner Name: " + wallet.getOwnerName());
         System.out.println("Phone Number: " + wallet.getMaskedPhone());
         System.out.println("Balance: " + wallet.getBalance());

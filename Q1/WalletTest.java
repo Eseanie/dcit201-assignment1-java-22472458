@@ -1,7 +1,7 @@
 public class WalletTest {
     public static void main(String[] args) {
-        MomoWallet stephanie = new MomoWallet("Stephanie Esinam", "0245679018", "2254");
-        MomoWallet kelvin = new MomoWallet("Kelvin Asare", "0243654198", "2657");
+        MoMoWallet stephanie = new MoMoWallet("Stephanie Esinam", "0245679018", "2254");
+        MoMoWallet kelvin = new MoMoWallet("Kelvin Asare", "0243654198", "2657");
 
         System.out.println("Wallets");
         System.out.println(stephanie);
@@ -31,7 +31,7 @@ public class WalletTest {
         System.out.println("stephanie transactions: " + stephanie.getTransactionCount());
 
         try{
-            new MomoWallet("Test", "3277786154", "1567");        
+            new MoMoWallet("Test", "3277786154", "1567");        
         } catch (IllegalArgumentException e) {
             System.out.println("Caught: " + e.getMessage());
         }
